@@ -160,6 +160,80 @@ $images['ansi-mh29-1-lift-table-standard'] = array(
 		. rect( 408, 244, 24, 16, PAPER, INK, 2.5 ),
 );
 
+// Guarding: the same raised table with a bellows drawn around the right half
+// of its mechanism, cut away on the left to show what it encloses, and a toe
+// guard along the deck's underside.
+$t       = scissor_table( array( 'h' => 120 ) );
+$bellows = '';
+for ( $y = 142; $y < 252; $y += 11 ) {
+	$bellows .= line( 240, $y, 372, $y, LINE, 2 );
+}
+$images['lift-table-guarding-and-lockout'] = array(
+	'A raised lift table with a bellows skirt around its mechanism and a toe guard under the deck edge',
+	ground()
+		. $t['svg']
+		. rect( 240, 138, 132, 114, PAPER, INK, 2.5 )
+		. $bellows
+		. path( 'M240 138 L232 147 L240 156 L232 165 L240 174 L232 183 L240 192 L232 201 L240 210 L232 219 L240 228 L232 237 L240 246 L236 252', 'none', INK, 2.5 )
+		. rect( 100, 133, 280, 6, PAPER, INK, 2 ),
+);
+
+// Pit or surface: a standard table lowered into a pit, its deck flush with
+// the floor, and a loaded pallet jack about to roll straight on.
+$pit_floor = 312;
+$t         = scissor_table(
+	array(
+		'pin'      => 172,
+		'base_top' => $pit_floor - 12,
+		'base_h'   => 12,
+		'base_x'   => array( 160, 424 ),
+		'plat_x'   => array( 154, 430 ),
+		'plat_t'   => 14,
+		'h'        => 10,
+		'leg'      => 240,
+		'outer'    => 12,
+		'inner'    => 7,
+		'cylinder' => false,
+	)
+);
+$images['lift-table-pit-vs-surface-mount'] = array(
+	'A lift table lowered into a pit with its deck flush with the floor, and a loaded pallet jack rolling toward it',
+	rect( 24, GROUND, 124, 44, 'url(#hatch)', 'none', 0 )
+		. rect( 436, GROUND, 30, 44, 'url(#hatch)', 'none', 0 )
+		. path( sprintf( 'M24 %1$s H148 V%2$s H436 V%1$s H466', GROUND, $pit_floor ), 'none', INK, STROKE )
+		. $t['svg']
+		. pallet_jack( 30 )
+		. pallet( 52, GROUND - 32, 96 )
+		. crate( 58, GROUND - 58, 84, 56 ),
+);
+
+// Tilt: a bulk box on a tilt table at 45 degrees, its level position ghosted.
+// It pivots on its near (left) bottom edge and the back rises.
+$tilt_pt = function ( $u, $v, $deg ) {
+	$a = deg2rad( $deg );
+	return n( 150 + $u * cos( $a ) - $v * sin( $a ) ) . ' ' . n( 236 - ( $u * sin( $a ) + $v * cos( $a ) ) );
+};
+$tilt_box = function ( $deg, $fill, $stroke, $sw, $extra = '' ) use ( $tilt_pt ) {
+	return path( 'M' . $tilt_pt( 0, 0, $deg ) . ' L' . $tilt_pt( 180, 0, $deg ) . ' L' . $tilt_pt( 180, 130, $deg ) . ' L' . $tilt_pt( 0, 130, $deg ) . ' Z', $fill, $stroke, $sw, $extra );
+};
+$parts = '';
+foreach ( array( array( 8, 8 ), array( 24, 8 ), array( 40, 8 ), array( 16, 22 ), array( 32, 22 ), array( 8, 36 ), array( 24, 36 ) ) as $p ) {
+	list( $px, $py ) = explode( ' ', $tilt_pt( $p[0], $p[1], 45 ) );
+	$parts          .= circle( $px, $py, 7, PAPER, MUTED, 2.5 );
+}
+$images['tilt-table-angle-guide'] = array(
+	'A bulk container on a tilt table tilted to 45 degrees, with its level position shown behind it',
+	ground()
+		. rect( 130, 252, 230, 24 )
+		. $tilt_box( 0, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. line( 260, 252, 245, 160, INK, 12 )
+		. path( 'M' . $tilt_pt( -10, 0, 45 ) . ' L' . $tilt_pt( 196, 0, 45 ) . ' L' . $tilt_pt( 196, -14, 45 ) . ' L' . $tilt_pt( -10, -14, 45 ) . ' Z', SIGNAL, INK, STROKE )
+		. $tilt_box( 45, PAPER, INK, STROKE )
+		. $parts
+		. line( 150, 252, 150, 236, INK, 5 )
+		. circle( 150, 236, 7 ),
+);
+
 /* ------------------------------------------------------------------ */
 
 $dir = dirname( __DIR__ ) . '/images/guides';
