@@ -190,6 +190,139 @@
       "template": "page-templates/applications.php",
       "excerpt": "The industries lift tables are specified for, and what changes about the specification in each one.",
       "content": "<p>Type and capacity narrow the field, but they do not tell you what a table has to survive. A washdown bay, a cleanroom, a packing line and a machine shop each rule out things the others allow — and those constraints are ordered with the table rather than added later.</p><p>Each page below lists the equipment whose manufacturers say it is built for that work, rather than everything that could plausibly be used there.</p>"
+    },
+    {
+      "slug": "resources",
+      "title": "Resources",
+      "template": "page-templates/resources.php",
+      "excerpt": "Buying guides, news from the manufacturers, and reports built from the published specifications of every lift table in the directory.",
+      "content": "<p>Everything here is written for the people who specify and buy lift tables: guides to the decisions, news from the manufacturers in the directory, and reports that analyze the specifications those manufacturers publish.</p>"
+    },
+    {
+      "slug": "news",
+      "title": "News",
+      "template": "page-templates/news.php",
+      "excerpt": "New products, updates and company news from the lift table manufacturers in the directory.",
+      "content": "<p>New products, product updates and company news from the manufacturers in this directory, with what each one means for the people specifying their equipment. Manufacturers with news to share can reach us at <a href=\"mailto:tim@lifttables.us\">tim@lifttables.us</a>.</p>"
+    },
+    {
+      "slug": "reports",
+      "title": "Reports",
+      "template": "page-templates/reports.php",
+      "excerpt": "Original analysis of the published specifications of thousands of lift table models from 20 manufacturers.",
+      "content": "<p>Reports built from the directory's own data: the published specifications of 4,702 lift table models from 20 manufacturers, normalized so they can be compared. Editors and analysts are welcome to cite them; each report says how to.</p>"
+    },
+    {
+      "slug": "autoquip-powered-base-scissor-lift",
+      "title": "Autoquip puts its Series 35 and DPL scissor lifts on a battery-powered drive base",
+      "template": "page-templates/news-article.php",
+      "date": "2026-10-03",
+      "excerpt": "A drivable, 5,000 lb-capacity base with a 24 VDC lithium power system turns a fixed scissor lift into a mobile workstation.",
+      "brands": [
+        "autoquip"
+      ],
+      "lines": [
+        "autoquip-series-35-scissor-lift-tables",
+        "autoquip-double-pantograph-scissor-lifts"
+      ],
+      "categories": [
+        "mobile-lift-tables",
+        "battery-powered-lift-tables",
+        "scissor-lift-tables"
+      ],
+      "image": "images/guides/png/autoquip-powered-base-scissor-lift.png",
+      "media": [
+        {
+          "file": "images/news/autoquip-powered-base.jpg",
+          "alt": "Autoquip powered base scissor lift on a factory floor",
+          "title": "Autoquip powered base scissor lift"
+        }
+      ],
+      "content": "<p>Autoquip has introduced a powered, drivable base for its Series 35 and DPL (double pantograph) scissor lifts. Fitted to the base, a lift that would normally be bolted to the floor becomes a mobile workstation: the operator drives it, loaded, to where the work is. Autoquip announced it in December 2025, with immediate availability and a capacity of 5,000 lb.</p>\n\n<figure class=\"figure figure--photo\"><div class=\"figure__plate\"><img src=\"{{media:autoquip-powered-base.jpg}}\" alt=\"Autoquip powered base scissor lift on a factory floor\" loading=\"lazy\" decoding=\"async\" /></div><figcaption class=\"figure__caption\">Photo: Autoquip, from <a href=\"https://autoquip.com/power-meets-mobility-autoquip-unveils-its-next-generation-powered-base-scissor-lift/\">its announcement</a>.</figcaption></figure>\n\n<h2>What it is</h2>\n\n<p>The base carries the lift on a chassis with driven wheels. High-torque gear motors at the drive wheels move it at one of two speeds, and a 24 VDC lithium power system runs it. Autoquip's figures for the battery:</p>\n\n<ul>\n<li>5 to 7 times longer service life</li>\n<li>Up to five times the runtime between charges, and an average of eight hours of continuous operation</li>\n<li>Up to five times faster charging, through an onboard battery management system and a 1,200 W charger</li>\n</ul>\n\n<p>A CAN-bus control system ties the battery, the charger and the operator display together, so the operator can see the battery's state at the controls.</p>\n\n[edt_figure key=\"powered-base\" caption=\"<strong>A fixed lift, made mobile.</strong> The lift sits on a chassis with driven wheels, a lithium battery and a steering handle with the controls. A drawing of the arrangement Autoquip describes, not of the product.\" alt=\"A scissor lift table on a battery-powered drive base with drive wheels, a battery and a steering handle\"]\n\n<h2>Why it matters</h2>\n\n<p>Mobile lift tables usually trade capacity for mobility. Of the 975 mobile lift table models in this directory, the median is rated 2,000 lb and none is rated above 6,000. Most are carts pushed by hand. A 5,000 lb lift that drives itself sits at the top of that range, and it is a Series 35 or DPL underneath: the same lifts Autoquip builds for fixed installations, with their full range of platforms and travels.</p>\n\n<p>It also removes an installation. A fixed lift needs a place on the floor, anchors and power run to it, and it stays where it was put. A lift on a powered base goes to the machine, the rack or the line that needs it that day, which suits work cells that change and shared equipment that serves several stations.</p>\n\n<h2>What to ask when specifying one</h2>\n\n<ol>\n<li>The floor the base will travel on: its slope, joints, dock plates and anything it must cross</li>\n<li>The heaviest load it carries while driving, as well as the heaviest it lifts</li>\n<li>Where it will be charged, and how many hours a shift it runs</li>\n<li>Whether it must hold position while the load is raised, and how it is braked or parked</li>\n</ol>\n\n<p>The <a href=\"/product-lines/autoquip-series-35-scissor-lift-tables/\">Series 35</a> and <a href=\"/product-lines/autoquip-double-pantograph-scissor-lifts/\">Double Pantograph</a> pages list the lifts the base is built for, and the <a href=\"/lift-table-power-options/\">power options guide</a> covers battery tables in general.</p>\n\n<p class=\"source\">Source: <a href=\"https://autoquip.com/power-meets-mobility-autoquip-unveils-its-next-generation-powered-base-scissor-lift/\">Autoquip, \"Power Meets Mobility: Autoquip Unveils Its Next-Generation Powered Base Scissor Lift,\" December 17, 2025.</a></p>"
+    },
+    {
+      "slug": "southworth-mast-lift-26",
+      "title": "Southworth launches the Mast Lift 26: pallet jack loading, seven-second travel, no hydraulic maintenance",
+      "template": "page-templates/news-article.php",
+      "date": "2026-10-03",
+      "excerpt": "A mast lift that lowers to half an inch for pallet jack loading, rises to 36.5 inches in about seven seconds, and stops within 200 ms when its scanners see someone.",
+      "brands": [
+        "southworth-products"
+      ],
+      "lines": [
+        "southworth-mast-lift-26"
+      ],
+      "categories": [
+        "pallet-lift-tables",
+        "floor-level-lift-tables",
+        "electric-lift-tables"
+      ],
+      "image": "images/guides/png/southworth-mast-lift-26.png",
+      "media": [
+        {
+          "file": "images/news/southworth-mast-lift-26.jpg",
+          "alt": "Southworth Mast Lift 26 with its platform lowered",
+          "title": "Southworth Mast Lift 26"
+        }
+      ],
+      "content": "<p>Southworth has launched the Mast Lift 26, a lift for unloading pallets and carts at a comfortable working height. Its platform lowers to half an inch, so a hand pallet jack rolls the load straight on with no forklift, then rises to 36.5 inches in about seven seconds. Southworth released it in spring 2026 alongside the Autofeeder, a pallet feeder for conveyor lines.</p>\n\n<figure class=\"figure figure--photo\"><div class=\"figure__plate\"><img src=\"{{media:southworth-mast-lift-26.jpg}}\" alt=\"Southworth Mast Lift 26 with its platform lowered\" loading=\"lazy\" decoding=\"async\" /></div><figcaption class=\"figure__caption\">Photo: Southworth, from <a href=\"https://www.southworthproducts.com/products/mast-lift-26/\">its announcement</a>.</figcaption></figure>\n\n<h2>The specification</h2>\n\n<ul>\n<li><strong>Platform:</strong> 44 × 56 in, unloadable from three sides</li>\n<li><strong>Capacity:</strong> 1,800 lb</li>\n<li><strong>Height:</strong> 0.5 in lowered, 36.5 in raised, in about seven seconds each way</li>\n<li><strong>Power:</strong> 230 V single phase, with 24 V DC controls</li>\n<li><strong>Footprint:</strong> 83 × 76 × 80 in</li>\n</ul>\n\n[edt_figure key=\"mast-lift\" caption=\"<strong>Half an inch to 36.5 inches.</strong> The platform lowers far enough for a loaded pallet jack to roll on. The dashed line is 10.5 inches, the median lowered height of the lift tables in this directory, which no hand pallet jack can reach.\" alt=\"A mast lift with its platform at floor level beside a pallet jack, and the platform raised to 36.5 inches\"]\n\n<h2>Three things set it apart</h2>\n\n<p><strong>It loads from the floor.</strong> Our <a href=\"/lift-table-pallet-jack-gap/\">report on lowered heights</a> found that 93.3% of the lift table models in this directory can't be loaded by a hand pallet jack. A half-inch lowered height puts the Mast Lift 26 in the 6.7% that can.</p>\n\n<p><strong>Its guarding is built around scanners.</strong> Several nanoScan safety scanners watch the floor around and beneath the platform, and anything detected in the zone stops it within 200 milliseconds. Mechanical guarding keeps hands out of the back of the mast, all moving parts are inside the mast, and redundancies prevent the platform from dropping if a part fails. The <a href=\"/lift-table-guarding-and-lockout/\">guarding guide</a> explains why the edges of a moving platform are where lift tables hurt people.</p>\n\n<p><strong>It has no hydraulics to maintain.</strong> The lift is driven by a sealed, cartridge-style electro-hydraulic actuator that Southworth says moves the platform up to three times faster than traditional hydraulic tables, with no leaks and no hydraulic maintenance. Actuators are swapped rather than repaired, and the components are rated for high cycle counts, which matters on a station that runs all shift; see the <a href=\"/lift-table-duty-cycle/\">duty cycle guide</a>.</p>\n\n<h2>Installation</h2>\n\n<p>The connections are pre-wired and the scanners are set at the factory, so the lift goes in as plug-and-play, and it can be moved to a new station with a pallet jack. A status light shows the machine's condition for troubleshooting.</p>\n\n<p>The <a href=\"/product-lines/southworth-mast-lift-26/\">Mast Lift 26 page</a> has the full specification and lets you request a quote from distributors who sell it.</p>\n\n<p class=\"source\">Source: <a href=\"https://www.southworthproducts.com/products/mast-lift-26/\">Southworth Products, Mast Lift 26 product page and brochure</a>, revised March 2026.</p>"
+    },
+    {
+      "slug": "ati-all-electric-reversible-boom-crane",
+      "title": "Air Technical Industries replaces hydraulics with screw actuators on an all-electric crane",
+      "template": "page-templates/news-article.php",
+      "date": "2026-10-03",
+      "excerpt": "ATI's electro-mechanical Reversible Boom Crane lifts 1,000 to 20,000 lb with no hydraulic fluid, for clean rooms and heavy manufacturing alike.",
+      "brands": [
+        "air-technical-industries"
+      ],
+      "lines": [
+        "ati-vertical-column-lift-tables",
+        "ati-mini-scissor-lift-tables"
+      ],
+      "categories": [
+        "electric-lift-tables"
+      ],
+      "image": "images/guides/png/ati-all-electric-reversible-boom-crane.png",
+      "media": [
+        {
+          "file": "images/news/ati-electric-reversible-boom-crane.png",
+          "alt": "Air Technical Industries all-electric reversible boom cranes",
+          "title": "ATI all-electric reversible boom crane"
+        }
+      ],
+      "content": "<p>Air Technical Industries (ATI) has launched a fully electro-mechanical version of its Reversible Boom Crane. Heavy-duty machine-screw actuators replace the hydraulic cylinders, so the crane runs with no hydraulic fluid at all. ATI announced it on April 16, 2026, citing growing demand from industries that cannot have hydraulic oil near their product.</p>\n\n<figure class=\"figure figure--photo\"><div class=\"figure__plate\"><img src=\"{{media:ati-electric-reversible-boom-crane.png}}\" alt=\"Air Technical Industries all-electric reversible boom cranes\" loading=\"lazy\" decoding=\"async\" /></div><figcaption class=\"figure__caption\">Photo: Air Technical Industries, from <a href=\"https://airtechnical.com/a-new-era-in-lifting-air-technical-industries-unveils-all-electric-knuckle-boom-crane/\">its announcement</a>.</figcaption></figure>\n\n<h2>The crane</h2>\n\n<ul>\n<li><strong>Capacity:</strong> models from 1,000 to 20,000 lb, and ATI says capacity is not reduced as the boom angle changes, unlike a carry-deck or truck crane</li>\n<li><strong>Reach:</strong> a counterbalanced base lets the boom reach clear beyond it, and the boom has a knuckle joint and a powered extension</li>\n<li><strong>Rotation:</strong> a gearmotor slewing drive turns the mast up to 30° each way</li>\n<li><strong>Two ways to lift:</strong> with the boom actuators, or with an integrated electric winch for straight vertical hoisting</li>\n<li><strong>Power:</strong> a 24 VDC lithium iron phosphate (LiFePO4) battery</li>\n<li><strong>Drive:</strong> walk-behind, with variable speed from creep to a fast walk, on a wired pendant or an optional radio control</li>\n</ul>\n\n[edt_figure key=\"screw-cylinder\" caption=\"<strong>Two ways to push.</strong> A hydraulic cylinder needs a pump, hoses and oil. A screw actuator turns a machine screw with an electric motor and a gearbox, and a nut on the screw drives the load.\" alt=\"A hydraulic cylinder with its hose and power unit beside a screw actuator with its motor and gearbox\"]\n\n<h2>Why it matters for lift tables too</h2>\n\n<p>The reasons for taking hydraulics out of a crane are the reasons for taking them out of a lift table: no oil to leak onto product in a clean room or food plant, no fluid to drift as the load sits, and quieter operation. The <a href=\"/lift-table-power-options/\">power options guide</a> covers screw-driven tables, which are a small part of the market: seven of the product lines in this directory, from four manufacturers.</p>\n\n<p>ATI is one of them. Its <a href=\"/product-lines/ati-vertical-column-lift-tables/\">Vertical Column Lift Tables</a> raise a cantilevered platform on a screw actuator with no hydraulic fluid, and its <a href=\"/product-lines/ati-mini-scissor-lift-tables/\">Mini Scissor Lift Tables</a> lift with an electro-mechanical ball screw. The new crane carries the same approach to loads up to 20,000 lb.</p>\n\n<p class=\"source\">Source: <a href=\"https://airtechnical.com/a-new-era-in-lifting-air-technical-industries-unveils-all-electric-knuckle-boom-crane/\">Air Technical Industries, \"A New Era in Lifting: Air Technical Industries Unveils All-Electric Knuckle Boom Crane,\" April 16, 2026.</a></p>"
+    },
+    {
+      "slug": "lift-table-pallet-jack-gap",
+      "title": "The pallet jack gap: 93% of lift tables can't be loaded by a hand pallet jack",
+      "template": "page-templates/report.php",
+      "date": "2026-10-03",
+      "excerpt": "An analysis of 4,498 lift table models from 20 manufacturers: only 6.7% lower far enough for a hand pallet jack, and none rated 20,000 lb or more.",
+      "brands": [
+        "southworth-products",
+        "presto-lifts",
+        "beacon-industries",
+        "lift-products",
+        "vestil",
+        "air-technical-industries",
+        "superlift",
+        "pentalift",
+        "autoquip",
+        "bishamon",
+        "econo-lift",
+        "blue-giant",
+        "lexco",
+        "premier-handling-solutions"
+      ],
+      "categories": [
+        "floor-level-lift-tables",
+        "low-profile-lift-tables",
+        "pallet-lift-tables",
+        "scissor-lift-tables"
+      ],
+      "image": "images/guides/png/pallet-jack-gap-report.png",
+      "content": "<p>The hand pallet jack is the most common way to move a pallet in a plant or a warehouse, and the lift table is one of the most common ways to raise one to working height. Most of the time, the two don't fit. Across the 4,498 lift table models in this directory that publish a lowered height, <strong>93.3% sit too high for a hand pallet jack to roll a load onto them</strong>. A buyer who needs one that does is choosing from 6.7% of the market, and the share shrinks to nothing as capacity rises.</p>\n\n<h2>Key findings</h2>\n\n<ul>\n<li><strong>6.7% of models</strong> lower to 4 inches or less, low enough for a hand pallet jack at floor level or up a short ramp. 4.3% reach true floor level, under one inch.</li>\n<li><strong>The median lift table lowers to 10.5 inches.</strong> Half of all models sit between 7.75 and 15.5 inches.</li>\n<li><strong>Capacity closes the door.</strong> Between 7% and 11% of models rated under 6,000 lb can be loaded by a pallet jack. From 10,000 to 19,999 lb it is 0.9%, 4 models of 431. At 20,000 lb and up it is none of 485.</li>\n<li><strong>14 of the 20 manufacturers</strong> build at least one floor-level or low-profile product line. Southworth Products builds the most, with 8.</li>\n</ul>\n\n<h2>The data</h2>\n\n<p>This report reads the published specifications of every lift table in the LiftTables.us directory as of October 3, 2026: 4,702 model rows from 20 manufacturers, of which 4,498 publish a lowered height. Lowered height is the height of the platform when the table is fully down, as the manufacturer publishes it.</p>\n\n<p>A model counts as <strong>pallet jack loadable</strong> if it lowers to 4 inches or less. A loaded hand pallet jack, lowered, carries its pallet a little over two inches off the floor, so a platform under one inch is at floor level and one up to about 4 inches can be reached with a short ramp. That is generous: whether a particular jack clears a particular ramp depends on its wheels and frame. Above 4 inches, a pallet jack cannot load the table without a pit or a lift truck.</p>\n\n<h2>Where lift tables sit</h2>\n\n[edt_figure key=\"lowered-heights\" caption=\"<strong>Most lift tables start well off the floor.</strong> The share of 4,498 models by lowered height. Only the two left-hand bands, 6.7% between them, can be loaded by a hand pallet jack.\" alt=\"Bar chart of lift table models by lowered height, with only the bands under 4 inches loadable by a pallet jack\" wide=\"1\"]\n\n<p>A scissor mechanism has to fold into the space under its platform, and the thickness of the folded legs, the base and the platform is the lowered height. The commonest bands are 6 to 8 inches, where 17.9% of models sit, and 12 to 16 inches, 22.6%. One model in eight sits 20 inches or more off the floor even when fully lowered.</p>\n\n<h2>Capacity and the pallet jack</h2>\n\n[edt_figure key=\"loadable-capacity\" caption=\"<strong>The heavier the table, the less likely a pallet jack can load it.</strong> The share of models in each capacity band that lower to 4 inches or less. The number under each band is how many models it holds.\" alt=\"Bar chart of the share of pallet jack loadable models by capacity, falling from about ten percent to none\"]\n\n<p>Heavier tables need deeper legs, larger pins and stiffer bases, and all of it has to fold underneath. The median lowered height rises from about 9 inches for tables rated 2,000 to 6,000 lb to 12.5 inches from 10,000 lb and 16 inches from 20,000 lb. The highest-rated pallet jack loadable model in the directory is rated 10,000 lb.</p>\n\n<p>For heavier loads arriving on a pallet jack, the practical answer is not a different table but a pit: a standard table set into the floor so its platform closes flush. The <a href=\"/lift-table-pit-vs-surface-mount/\">pit or surface mount guide</a> covers that choice.</p>\n\n<h2>Who builds for the pallet jack</h2>\n\n[edt_figure key=\"floor-level-brands\" caption=\"<strong>14 manufacturers build floor-level or low-profile lift tables.</strong> Product lines filed under Floor Level or Low Profile Lift Tables in this directory, by brand. Counted by product line, so a brand whose specifications don't publish a lowered height still counts.\" alt=\"Bar chart of manufacturers by number of floor-level and low-profile lift table product lines\"]\n\n<p>Pallet jack loading is a specialty, and a handful of manufacturers have built product families around it. <strong>Southworth Products</strong> leads with 8 floor-level or low-profile lines, from roll-on PalletPal levelers to pan-style container tilters, and launched the <a href=\"/southworth-mast-lift-26/\">Mast Lift 26</a>, which lowers to half an inch, in 2026. <strong>Presto Lifts</strong> follows with 7, including its XZ Series floor-height tables and floor-level tilters. <strong>Beacon Industries</strong>, <strong>Lift Products Inc.</strong> and <strong>Vestil Manufacturing</strong> each build 6.</p>\n\n<p>By models rather than lines, <strong>Vestil Manufacturing</strong> publishes the most that a pallet jack can load, 75, and <strong>Air Technical Industries</strong> has the highest share of its range in this class: 66 of its 194 models with a published lowered height, 34%, through its Zero-Low tables.</p>\n\n<h2>What it means for buyers</h2>\n\n<ol>\n<li><strong>Decide how loads arrive before anything else.</strong> If a hand pallet jack delivers them, more than nine tables in ten are ruled out before capacity or platform size is considered.</li>\n<li><strong>Above about 6,000 lb, plan a pit.</strong> Pallet jack loadable designs thin out sharply above that rating and disappear above 10,000 lb.</li>\n<li><strong>Measure the jack, not the pallet.</strong> Wheel diameter and frame height decide whether a jack climbs a ramp onto a low-profile deck.</li>\n</ol>\n\n<p>The <a href=\"/lift-table-loading-options/\">loading guide</a> walks through the options in detail, and the <a href=\"/lift-tables/floor-level-lift-tables/\">floor level</a> and <a href=\"/lift-tables/low-profile-lift-tables/\">low profile</a> categories list every model.</p>\n\n<h2>How to cite this report</h2>\n\n<p class=\"keypoint\">LiftTables.us, \"The pallet jack gap: 93% of lift tables can't be loaded by a hand pallet jack,\" October 3, 2026, https://lifttables.us/lift-table-pallet-jack-gap/</p>\n\n<p>The figures may be reproduced with that credit and a link. Editors who want the underlying counts by brand, capacity or category can ask at <a href=\"mailto:tim@lifttables.us\">tim@lifttables.us</a>.</p>\n\n<p class=\"source\">Method: published specifications from the manufacturers' websites and spec sheets, as recorded in the LiftTables.us directory on October 3, 2026. Lowered heights are copied as published and not adjusted; models whose specifications give no lowered height are excluded from the percentages but their product lines are counted in the brand chart.</p>"
     }
   ]
 }

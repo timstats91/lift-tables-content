@@ -235,6 +235,72 @@ $images['tilt-table-angle-guide'] = array(
 );
 
 /* ------------------------------------------------------------------ */
+/* News and reports: same hand, same folder                            */
+/* ------------------------------------------------------------------ */
+
+// Autoquip's powered base: a scissor table on a drivable base, with its
+// battery, drive wheel and steering handle, and the direction it drives.
+$t = scissor_table( array( 'base_top' => 214, 'base_h' => 10, 'h' => 100, 'pin' => 150, 'base_x' => array( 130, 380 ), 'plat_x' => array( 120, 390 ) ) );
+$images['autoquip-powered-base-scissor-lift'] = array(
+	'A scissor lift table on a battery-powered drive base',
+	ground()
+		. rect( 110, 224, 300, 22 )
+		. circle( 150, 254, 18 ) . circle( 150, 254, 6 )
+		. circle( 372, 262, 12 )
+		. rect( 404, 196, 46, 50, PAPER, INK, STROKE )
+		. line( 452, 200, 466, 130, INK, 6 )
+		. rect( 452, 110, 26, 20 )
+		. $t['svg']
+		. crate( 190, $t['top'], 130, 60 )
+		. path( 'M96 236 H44', 'none', MUTED, 3 ) . path( 'M56 226 L44 236 L56 246', 'none', MUTED, 3 ),
+);
+
+// Southworth's Mast Lift 26: the platform at the floor with a loaded pallet
+// jack about to roll on, the raised platform ghosted, the mast behind.
+$images['southworth-mast-lift-26'] = array(
+	'A mast lift with its platform at floor level and a loaded pallet jack beside it',
+	ground()
+		. rect( 382, 86, 34, 190 )
+		. rect( 174, 132, 206, 10, 'none', LINE, 2.5 )
+		. rect( 174, 266, 206, 8, SIGNAL, INK, 2.5 )
+		. path( 'M118 276 A 70 12 0 0 0 172 274', 'none', LINE, 2.5, ' stroke-dasharray="5 4"' )
+		. pallet_jack( 40 )
+		. pallet( 64, GROUND - 32, 96 )
+		. crate( 70, GROUND - 58, 84, 56 ),
+);
+
+// ATI's all-electric crane: a counterbalanced base, a mast and a knuckle
+// boom, the boom driven by a screw rather than a cylinder.
+$images['ati-all-electric-reversible-boom-crane'] = array(
+	'A counterbalanced knuckle boom crane whose boom is driven by a screw actuator',
+	ground()
+		. rect( 90, 232, 200, 30 )
+		. circle( 120, 266, 10 ) . circle( 262, 266, 10 )
+		. rect( 96, 196, 60, 36, PAPER, INK, STROKE )
+		. rect( 160, 112, 22, 120 )
+		. line( 171, 118, 330, 78, INK, 14 )
+		. line( 330, 78, 400, 150, INK, 12 )
+		. line( 182, 190, 290, 92, INK, 8, ' stroke-dasharray="3 3"' )
+		. rect( 236, 128, 22, 14, SIGNAL, INK, 2.5 )
+		. line( 400, 150, 400, 196, MUTED, 2.5 )
+		. path( 'M392 196 H408 V206 A8 8 0 0 1 392 206 Z', 'none', INK, 2.5 )
+		. circle( 171, 118, 7 ) . circle( 330, 78, 7 ),
+);
+
+// The pallet jack gap: five deck heights, the commonest heights in the
+// catalog, and the one pallet jack that can reach only the lowest.
+$decks = '';
+foreach ( array( 2, 34, 50, 64, 84 ) as $i => $h ) {
+	$x       = 170 + $i * 60;
+	$decks  .= rect( $x, GROUND - $h - 10, 52, 10, 0 === $i ? SIGNAL : 'none', 0 === $i ? INK : LINE, 2.5 );
+	$decks  .= 0 === $i ? '' : line( $x + 26, GROUND - $h, $x + 26, GROUND, LINE, 2.5, ' stroke-dasharray="4 4"' );
+}
+$images['pallet-jack-gap-report'] = array(
+	'A loaded pallet jack beside five lift table decks at increasing heights, only the lowest at floor level',
+	ground() . $decks . pallet_jack( 20 ) . pallet( 44, GROUND - 32, 96 ) . crate( 50, GROUND - 58, 84, 56 ),
+);
+
+/* ------------------------------------------------------------------ */
 
 $dir = dirname( __DIR__ ) . '/images/guides';
 
