@@ -1,0 +1,7 @@
+﻿rated_capacity_band,models,pallet_jack_loadable_models,loadable_share_pct,median_lowered_height_in
+"Under 2,000 lb",759,53,7,11
+"2,000–3,999 lb",1188,130,10.9,9.44
+"4,000–5,999 lb",881,84,9.5,9
+"6,000–9,999 lb",721,28,3.9,9.75
+"10,000–19,999 lb",431,4,0.9,12.5
+"20,000 lb and up",485,0,0,16

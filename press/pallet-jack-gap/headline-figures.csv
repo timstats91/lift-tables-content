@@ -1,0 +1,14 @@
+﻿figure,value
+"Model rows in the directory",4702
+"Models publishing a lowered height",4498
+"Pallet jack loadable models (lowered height 4 in or less)",301
+"Pallet jack loadable share (%)",6.7
+"Not loadable share (%)",93.3
+"Floor-level models (under 1 in)",193
+"Median lowered height (in)",10.5
+"25th percentile lowered height (in)",7.75
+"75th percentile lowered height (in)",15.5
+"Highest-rated pallet jack loadable model (lb)",10000
+"Manufacturers in the directory",20
+"Manufacturers with a floor-level or low-profile line",14
+"Data as of",2026-10-03

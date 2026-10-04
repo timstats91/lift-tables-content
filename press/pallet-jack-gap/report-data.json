@@ -1,0 +1,294 @@
+{
+ "generated": "2026-10-03",
+ "models": 4702,
+ "withLowered": 4498,
+ "median": 10.5,
+ "p25": 7.75,
+ "p75": 15.5,
+ "buckets": [
+  {
+   "label": "Under 1 in",
+   "lo": 0,
+   "hi": 1,
+   "count": 193,
+   "pct": 4.3
+  },
+  {
+   "label": "1–4 in",
+   "lo": 1,
+   "hi": 4,
+   "count": 106,
+   "pct": 2.4
+  },
+  {
+   "label": "4–6 in",
+   "lo": 4,
+   "hi": 6,
+   "count": 83,
+   "pct": 1.8
+  },
+  {
+   "label": "6–8 in",
+   "lo": 6,
+   "hi": 8,
+   "count": 803,
+   "pct": 17.9
+  },
+  {
+   "label": "8–10 in",
+   "lo": 8,
+   "hi": 10,
+   "count": 710,
+   "pct": 15.8
+  },
+  {
+   "label": "10–12 in",
+   "lo": 10,
+   "hi": 12,
+   "count": 545,
+   "pct": 12.1
+  },
+  {
+   "label": "12–16 in",
+   "lo": 12,
+   "hi": 16,
+   "count": 1016,
+   "pct": 22.6
+  },
+  {
+   "label": "16–20 in",
+   "lo": 16,
+   "hi": 20,
+   "count": 476,
+   "pct": 10.6
+  },
+  {
+   "label": "20 in and up",
+   "lo": 20,
+   "hi": 999,
+   "count": 566,
+   "pct": 12.6
+  }
+ ],
+ "floor": 193,
+ "ramp": 108,
+ "loadable": 301,
+ "loadablePct": 6.7,
+ "notLoadablePct": 93.3,
+ "byCapacity": [
+  {
+   "label": "Under 2,000 lb",
+   "models": 759,
+   "loadable": 53,
+   "pct": 7,
+   "medianLow": 11
+  },
+  {
+   "label": "2,000–3,999 lb",
+   "models": 1188,
+   "loadable": 130,
+   "pct": 10.9,
+   "medianLow": 9.4375
+  },
+  {
+   "label": "4,000–5,999 lb",
+   "models": 881,
+   "loadable": 84,
+   "pct": 9.5,
+   "medianLow": 9
+  },
+  {
+   "label": "6,000–9,999 lb",
+   "models": 721,
+   "loadable": 28,
+   "pct": 3.9,
+   "medianLow": 9.75
+  },
+  {
+   "label": "10,000–19,999 lb",
+   "models": 431,
+   "loadable": 4,
+   "pct": 0.9,
+   "medianLow": 12.5
+  },
+  {
+   "label": "20,000 lb and up",
+   "models": 485,
+   "loadable": 0,
+   "pct": 0,
+   "medianLow": 16
+  }
+ ],
+ "maxLoadableCap": 10000,
+ "maxFloorCap": 10000,
+ "byBrand": [
+  {
+   "brand": "vestil",
+   "title": "Vestil Manufacturing",
+   "models": 737,
+   "loadable": 75,
+   "floor": 39,
+   "lines": 8,
+   "pct": 10.2
+  },
+  {
+   "brand": "air-technical-industries",
+   "title": "Air Technical Industries",
+   "models": 194,
+   "loadable": 66,
+   "floor": 47,
+   "lines": 6,
+   "pct": 34
+  },
+  {
+   "brand": "presto-lifts",
+   "title": "Presto Lifts",
+   "models": 272,
+   "loadable": 31,
+   "floor": 24,
+   "lines": 9,
+   "pct": 11.4
+  },
+  {
+   "brand": "econo-lift",
+   "title": "Econo Lift",
+   "models": 239,
+   "loadable": 27,
+   "floor": 21,
+   "lines": 2,
+   "pct": 11.3
+  },
+  {
+   "brand": "lift-products",
+   "title": "Lift Products Inc.",
+   "models": 226,
+   "loadable": 27,
+   "floor": 9,
+   "lines": 5,
+   "pct": 11.9
+  },
+  {
+   "brand": "beacon-industries",
+   "title": "Beacon Industries",
+   "models": 507,
+   "loadable": 24,
+   "floor": 19,
+   "lines": 5,
+   "pct": 4.7
+  },
+  {
+   "brand": "southworth-products",
+   "title": "Southworth Products",
+   "models": 199,
+   "loadable": 19,
+   "floor": 13,
+   "lines": 10,
+   "pct": 9.5
+  },
+  {
+   "brand": "superlift",
+   "title": "Superlift Material Handling",
+   "models": 114,
+   "loadable": 10,
+   "floor": 9,
+   "lines": 2,
+   "pct": 8.8
+  },
+  {
+   "brand": "bishamon",
+   "title": "Bishamon",
+   "models": 69,
+   "loadable": 8,
+   "floor": 0,
+   "lines": 2,
+   "pct": 11.6
+  },
+  {
+   "brand": "autoquip",
+   "title": "Autoquip",
+   "models": 736,
+   "loadable": 6,
+   "floor": 4,
+   "lines": 2,
+   "pct": 0.8
+  },
+  {
+   "brand": "blue-giant",
+   "title": "Blue Giant",
+   "models": 108,
+   "loadable": 4,
+   "floor": 4,
+   "lines": 1,
+   "pct": 3.7
+  },
+  {
+   "brand": "premier-handling-solutions",
+   "title": "Premier Handling Solutions",
+   "models": 68,
+   "loadable": 4,
+   "floor": 4,
+   "lines": 1,
+   "pct": 5.9
+  },
+  {
+   "brand": "advance-lifts",
+   "title": "Advance Lifts",
+   "models": 564,
+   "loadable": 0,
+   "floor": 0,
+   "lines": 0,
+   "pct": 0
+  },
+  {
+   "brand": "american-lifts",
+   "title": "American Lifts",
+   "models": 131,
+   "loadable": 0,
+   "floor": 0,
+   "lines": 0,
+   "pct": 0
+  },
+  {
+   "brand": "ecoa",
+   "title": "ECOA",
+   "models": 114,
+   "loadable": 0,
+   "floor": 0,
+   "lines": 0,
+   "pct": 0
+  },
+  {
+   "brand": "lexco",
+   "title": "Lexco",
+   "models": 97,
+   "loadable": 0,
+   "floor": 0,
+   "lines": 0,
+   "pct": 0
+  },
+  {
+   "brand": "pentalift",
+   "title": "Pentalift Equipment",
+   "models": 76,
+   "loadable": 0,
+   "floor": 0,
+   "lines": 0,
+   "pct": 0
+  },
+  {
+   "brand": "wesco-industrial-products",
+   "title": "Wesco Industrial Products",
+   "models": 47,
+   "loadable": 0,
+   "floor": 0,
+   "lines": 0,
+   "pct": 0
+  }
+ ],
+ "brandsWithAny": 12,
+ "brandCount": 18,
+ "lineCats": {
+  "Lift Tables > Floor Level Lift Tables": 37,
+  "Lift Tables > Low Profile Lift Tables": 21
+ }
+}
