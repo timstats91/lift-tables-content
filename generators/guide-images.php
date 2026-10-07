@@ -234,6 +234,26 @@ $images['tilt-table-angle-guide'] = array(
 		. circle( 150, 236, 7 ),
 );
 
+// Scissor or post: a loaded scissor table beside a mobile post table carrying
+// a part. The post table's lowered deck is ghosted, to show how short its
+// travel is and how high it starts.
+$t = scissor_table( array( 'pin' => 56, 'base_top' => 262, 'base_h' => 14, 'base_x' => array( 40, 220 ), 'plat_x' => array( 30, 230 ), 'h' => 70, 'leg' => 150, 'outer' => 14, 'inner' => 9, 'barrel' => 8 ) );
+$images['scissor-vs-post-lift-table'] = array(
+	'A loaded scissor lift table beside a mobile post lift table carrying a part, its lower position shown behind it',
+	ground()
+		. $t['svg']
+		. crate( 70, $t['top'], 120, 60 )
+		. rect( 300, 160, 120, 16, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. caster( 300, 252, 265 )
+		. caster( 420, 252, 265 )
+		. rect( 286, 238, 148, 14 )
+		. line( 286, 246, 264, 232, INK, 6 )
+		. rect( 348, 140, 24, 98 )
+		. rect( 352, 132, 16, 8 )
+		. rect( 300, 116, 120, 16, SIGNAL )
+		. crate( 326, 116, 68, 44 ),
+);
+
 /* ------------------------------------------------------------------ */
 /* News and reports: same hand, same folder                            */
 /* ------------------------------------------------------------------ */
