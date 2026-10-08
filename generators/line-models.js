@@ -22,10 +22,12 @@ function get(url) {
 
 const clean = s => s.replace(/<[^>]+>/g, ' ').replace(/&#8243;|&#8221;|&#8220;|&quot;/g, '"').replace(/&#8242;|&#8217;/g, "'").replace(/&#215;/g, 'x').replace(/&#186;|&deg;|&#176;|º/g, '°').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
-// Inches from "9-3/4", "10 -3/4", "1 1/2", "3/8", "18\"", "10'" (feet), "4.25\"".
+// Inches from "9-3/4", "10 -3/4", "13 – 3/4", "1 1/2", "3/8", "18\"", "10'" (feet), "4.25\"".
+// Advance writes some fractions with a spaced en dash ("13 &#8211; 3/4"); it
+// reads as a hyphen, or the cell comes out blank.
 function inches(v) {
   if (v === undefined || v === null) return '';
-  let s = String(v).trim().replace(/["”]/g, '').replace(/\s*-\s*(?=\d+\/\d+)/, ' ');
+  let s = String(v).trim().replace(/&#821[12];/g, '-').replace(/["”]/g, '').replace(/\s*[-–—]\s*(?=\d+\/\d+)/, ' ');
   if (!s || /n\/a/i.test(s)) return '';
   // Feet and inches: "1' 3-1/2", "11' 3-1/2".
   const fi = s.match(/^(\d+)'\s*-?\s*(.+)$/);
@@ -99,9 +101,22 @@ function autoquip(family) {
         ? platform(`${m.min_platform_width} x ${m.min_platform_length}`, m.max_platform_width && m.max_platform_length ? `${m.max_platform_width} x ${m.max_platform_length}` : '')
         : '',
       lowered_height_in: inches(m.lowered_height),
-      raised_height_in: inches(m.raised_height),
+      raised_height_in: autoquipRaised(m),
       notes: notes([m.travel_in ? `${frac(inches(m.travel_in))} in travel` : '', m.travel_deg ? `${m.travel_deg}° tilt` : '']),
     }));
+}
+
+// The API leaves raised height empty on a few vertical lifts (the 180 in
+// Series 35 Triple High models) while giving lowered height and travel. Raised
+// is lowered plus travel -- every complete row in those tables bears it out --
+// so it is worked out rather than shown as a blank. A tilter's travel is in
+// degrees and is never added.
+function autoquipRaised(m) {
+  const raised = inches(m.raised_height);
+  if (raised !== '') return raised;
+  const low = inches(m.lowered_height);
+  const travel = inches(m.travel_in);
+  return low !== '' && travel !== '' && !m.travel_deg ? Math.round((low + travel) * 1000) / 1000 : '';
 }
 
 /* ----------------------------------------------------------- Advance Lifts */
@@ -141,7 +156,9 @@ const pick = (o, ...keys) => { for (const k of keys) { const hit = Object.keys(o
 function advanceLift(o) {
   const travel = inches(pick(o, 'travel'));
   return row({
-    model: o.model || o['model no.'],
+    // Advance model codes never contain a space; one row of their HD double
+    // wide table reads "HD VDW-12846".
+    model: String(o.model || o['model no.'] || '').replace(/\s+/g, ''),
     capacity_lbs: lbs(pick(o, 'capacity')),
     platform: platform(pick(o, 'min platform', 'min. platform', 'platform minimum', 'minimum'), pick(o, 'max platform', 'max. platform', 'platform maximum', 'maximum platform', 'maximum')),
     lowered_height_in: inches(pick(o, 'lowered')),

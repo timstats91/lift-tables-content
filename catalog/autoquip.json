@@ -1965,35 +1965,40 @@
                     "capacity_lbs": 300,
                     "platform": "32 x 87 to 48 x 96 in",
                     "lowered_height_in": 24,
-                    "notes": "180 in travel"
+                    "notes": "180 in travel",
+                    "raised_height_in": 204
                 },
                 {
                     "model": "S35-180-0010-TH",
                     "capacity_lbs": 1000,
                     "platform": "32 x 90 to 48 x 100 in",
                     "lowered_height_in": 36,
-                    "notes": "180 in travel"
+                    "notes": "180 in travel",
+                    "raised_height_in": 216
                 },
                 {
                     "model": "S35-180-0017-TH",
                     "capacity_lbs": 1700,
                     "platform": "32 x 87 to 48 x 96 in",
                     "lowered_height_in": 24,
-                    "notes": "180 in travel"
+                    "notes": "180 in travel",
+                    "raised_height_in": 204
                 },
                 {
                     "model": "S35-180-0024-TH",
                     "capacity_lbs": 2400,
                     "platform": "32 x 90 to 48 x 100 in",
                     "lowered_height_in": 24,
-                    "notes": "180 in travel"
+                    "notes": "180 in travel",
+                    "raised_height_in": 204
                 },
                 {
                     "model": "S35-180-0036-TH",
                     "capacity_lbs": 3600,
                     "platform": "32 x 87 to 48 x 96 in",
                     "lowered_height_in": 24,
-                    "notes": "180 in travel"
+                    "notes": "180 in travel",
+                    "raised_height_in": 204
                 }
             ],
             "categories": [

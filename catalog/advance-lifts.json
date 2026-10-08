@@ -2381,78 +2381,104 @@
                     "model": "HDEDW-19222",
                     "capacity_lbs": 19200,
                     "platform": "84 x 48 to 108 x 78 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 35.75,
                     "notes": "22 in travel"
                 },
                 {
                     "model": "HDVDW-12822",
                     "capacity_lbs": 12800,
                     "platform": "108 x 48 to 132 x 78 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 35.75,
                     "notes": "22 in travel"
                 },
                 {
                     "model": "HDVDW-16022",
                     "capacity_lbs": 16000,
                     "platform": "108 x 48 to 132 x 78 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 35.75,
                     "notes": "22 in travel"
                 },
                 {
                     "model": "HDVDW-19222",
                     "capacity_lbs": 19200,
                     "platform": "108 x 48 to 132 x 78 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 35.75,
                     "notes": "22 in travel"
                 },
                 {
                     "model": "HDDW-12834",
                     "capacity_lbs": 12800,
                     "platform": "60 x 60 to 84 x 90 in",
+                    "lowered_height_in": 11.75,
+                    "raised_height_in": 45.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDDW-16034",
                     "capacity_lbs": 16000,
                     "platform": "60 x 60 to 84 x 90 in",
+                    "lowered_height_in": 11.75,
+                    "raised_height_in": 45.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDDW-19234",
                     "capacity_lbs": 19200,
                     "platform": "60 x 60 to 84 x 90 in",
+                    "lowered_height_in": 11.75,
+                    "raised_height_in": 45.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDEDW-12834",
                     "capacity_lbs": 12800,
                     "platform": "84 x 60 to 108 x 90 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 47.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDEDW-16034",
                     "capacity_lbs": 16000,
                     "platform": "84 x 60 to 108 x 90 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 47.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDEDW-19234",
                     "capacity_lbs": 19200,
                     "platform": "84 x 60 to 108 x 90 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 47.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDVDW-12834",
                     "capacity_lbs": 12800,
                     "platform": "108 x 60 to 132 x 90 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 47.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDVDW-16034",
                     "capacity_lbs": 16000,
                     "platform": "108 x 60 to 132 x 90 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 47.75,
                     "notes": "34 in travel"
                 },
                 {
                     "model": "HDVDW-19234",
                     "capacity_lbs": 19200,
                     "platform": "108 x 60 to 132 x 90 in",
+                    "lowered_height_in": 13.75,
+                    "raised_height_in": 47.75,
                     "notes": "34 in travel"
                 },
                 {
@@ -2504,7 +2530,7 @@
                     "notes": "46 in travel"
                 },
                 {
-                    "model": "HD VDW-12846",
+                    "model": "HDVDW-12846",
                     "capacity_lbs": 12800,
                     "platform": "108 x 68 to 132 x 98 in",
                     "lowered_height_in": 14,
@@ -4630,7 +4656,7 @@
                     "model": "BFL3-2180",
                     "capacity_lbs": 2000,
                     "platform": "6 x 8 to 8 x 10 ft",
-                    "lowered_height_in": 24,
+                    "lowered_height_in": 24.25,
                     "raised_height_in": 204.25,
                     "notes": "180 in travel"
                 },
@@ -4638,7 +4664,7 @@
                     "model": "BFL3-4180",
                     "capacity_lbs": 4000,
                     "platform": "6 x 8 to 8 x 10 ft",
-                    "lowered_height_in": 24,
+                    "lowered_height_in": 24.25,
                     "raised_height_in": 204.25,
                     "notes": "180 in travel"
                 },
