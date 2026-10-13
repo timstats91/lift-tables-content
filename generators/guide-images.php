@@ -366,6 +366,22 @@ $images['ati-all-electric-reversible-boom-crane'] = array(
 		. circle( 171, 118, 7 ) . circle( 330, 78, 7 ),
 );
 
+// Blue Giant ZPLN: a floor-level deck between its side pods, a loaded pallet
+// on it, the pallet jack backing away, and the raised deck and drive-through
+// lip ghosted above.
+$images['blue-giant-zpln-redesign'] = array(
+	'A floor-level scissor lift with a pallet on its deck between low side pods, a pallet jack backing away, and the raised deck with a drive-through lip shown above',
+	ground()
+		. rect( 196, 120, 216, 12, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. rect( 412, 120, 40, 8, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. rect( 186, GROUND - 26, 236, 26, PAPER, INK, STROKE )
+		. rect( 196, GROUND - 6, 216, 6, SIGNAL, INK, 2.5 )
+		. rect( 176, GROUND - 4, 20, 4, SIGNAL, INK, 2.5 )
+		. pallet( 214, GROUND - 6, 180 )
+		. crate( 234, GROUND - 32, 140, 64 )
+		. pallet_jack( 30 ),
+);
+
 // The pallet jack gap: five deck heights, the commonest heights in the
 // catalog, and the one pallet jack that can reach only the lowest.
 $decks = '';

@@ -75,6 +75,18 @@ $cards = array(
 		),
 		'note'    => 'Eleven of the 20 manufacturers in the directory build a self-leveling pallet positioner.',
 	),
+	'blue-giant-zpln-redesign' => array(
+		'eyebrow' => 'LiftTables.us news',
+		'title'   => 'Floor-level loading, now drive-through',
+		'dek'     => 'Blue Giant redesigns its zero-ground-level lift table.',
+		'drawing' => 'images/guides/blue-giant-zpln-redesign.svg',
+		'crop'    => '-8 104 496 200',
+		'split'   => array(
+			array( 'Load', 'At the floor, from a pallet jack' ),
+			array( 'Unload', 'At 36 in, out the far side' ),
+		),
+		'note'    => 'Of the 319 product lines in our directory, only two mention a drive-through version.',
+	),
 );
 
 $only = $argv[1] ?? null;

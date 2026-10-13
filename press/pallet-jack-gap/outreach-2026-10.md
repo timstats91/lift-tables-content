@@ -16,6 +16,8 @@ Everything here is a draft for Tim to edit and send himself. Send follow-ups as 
   | Post tables | 211 | 0% |
 
   "Loadable" means a lowered height of 4 in or less. A table can sit in more than one row.
+
+  Chart (2400 × 1500) and CSV to attach: `outreach/press-extra/loadable-by-table-type.png` and `.csv`, at the site root. They are kept local, not in the public press kit, while MMH has first refusal.
 - **Manufacturers are working on the floor-level end in 2026:**
   - Blue Giant redesigned its Zero Ground Level scissor lift as the ZPLN series, with new drive-through ZPLNDT models (2026 brochure; manuals revised 7 Oct).
   - Bishamon's 2026 brochure says its floor-level EZ-Off Lifter is in redesign, with production on hold.
