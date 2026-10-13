@@ -39,6 +39,42 @@ $cards = array(
 		),
 		'note'    => 'Of 211 floor-level models in the directory, the median is rated 2,500 lb and none above 10,000.',
 	),
+	'scissor-vs-post-lift-table'      => array(
+		'eyebrow' => 'LiftTables.us guide',
+		'title'   => 'Scissor or post lift table?',
+		'dek'     => 'It depends where the load starts.',
+		'drawing' => 'images/guides/scissor-vs-post-lift-table.svg',
+		'crop'    => '-8 96 496 200',
+		'split'   => array(
+			array( 'Load starts on the floor', 'A scissor: lowers to 10 in, travels 36' ),
+			array( 'Load starts at bench height', 'A post table: starts at 30 in, travels 18' ),
+		),
+		'note'    => 'Medians across the directory. Every one of the 18 post table lines is on casters, and none is rated above 6,000 lb.',
+	),
+	'ansi-mh29-1-lift-table-standard' => array(
+		'eyebrow' => 'LiftTables.us guide',
+		'title'   => 'Five things to check on a lift table quote',
+		'dek'     => 'What ANSI MH29.1 expects, and where to find it on the drawing.',
+		'drawing' => 'images/guides/ansi-mh29-1-lift-table-standard.svg',
+		'crop'    => '-8 96 496 200',
+		'split'   => array(
+			array( 'On the table', 'Velocity fuse, maintenance prop, toe guard' ),
+			array( 'On the plate and the panel', 'Rated capacity, lockable disconnect' ),
+		),
+		'note'    => 'The standard splits safety three ways: the manufacturer, the owner and the operator each have a share.',
+	),
+	'pallet-positioners'              => array(
+		'eyebrow' => 'LiftTables.us guide',
+		'title'   => 'Building pallets by hand?',
+		'dek'     => 'A self-leveling table starts the first layer at 33.5 inches, not 5.5.',
+		'drawing' => 'images/guides/pallet-positioners.svg',
+		'crop'    => '-8 20 496 280',
+		'split'   => array(
+			array( 'Spring or air', 'No controls: it sinks as each layer goes on' ),
+			array( 'Powered, from the floor', 'Covers a tall pallet top to bottom' ),
+		),
+		'note'    => 'Eleven of the 20 manufacturers in the directory build a self-leveling pallet positioner.',
+	),
 );
 
 $only = $argv[1] ?? null;
