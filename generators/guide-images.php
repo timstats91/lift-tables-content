@@ -254,6 +254,65 @@ $images['scissor-vs-post-lift-table'] = array(
 		. crate( 326, 116, 68, 44 ),
 );
 
+// Pallet positioners: a spring positioner sunk under a full stack, the empty
+// pallet's raised deck ghosted above where it started, and the turntable ring.
+$t = scissor_table( array( 'h' => 26, 'pin' => 150, 'base_x' => array( 140, 340 ), 'plat_x' => array( 130, 350 ), 'plat_t' => 12, 'leg' => 186, 'cylinder' => false, 'outer' => 14, 'inner' => 9 ) );
+$stack = '';
+for ( $i = 0; $i < 5; $i++ ) {
+	$stack .= crate( 168, $t['top'] - 26 - 6 - $i * 30, 144, 30 );
+}
+$images['pallet-positioners'] = array(
+	'A self-leveling pallet positioner sunk under a full pallet, with its raised empty position shown above',
+	ground()
+		. $t['svg']
+		. rect( 130, 96, 220, 12, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. rect( 150, $t['top'] - 6, 180, 6, PAPER, INK, 2.5 )
+		. pallet( 158, $t['top'] - 6, 164 )
+		. $stack,
+);
+
+// Platform size: a load sized to the deck, and a wider one ghosted hanging
+// past both ends.
+$t = scissor_table( array( 'h' => 104 ) );
+$images['lift-table-platform-size'] = array(
+	'A load matched to a lift table platform, with a larger load shown overhanging both ends',
+	ground()
+		. $t['svg']
+		. rect( 60, $t['top'] - 74, 360, 74, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. crate( 110, $t['top'], 260, 74 ),
+);
+
+// Travel: the deck raised to meet a conveyor, the lowered deck ghosted.
+$t = scissor_table( array( 'h' => 124, 'pin' => 70, 'base_x' => array( 50, 280 ), 'plat_x' => array( 40, 290 ), 'leg' => 200 ) );
+$rollers = '';
+for ( $x = 318; $x <= 446; $x += 16 ) {
+	$rollers .= circle( $x, $t['top'] + 6, 6 );
+}
+$images['lift-table-travel-and-raised-height'] = array(
+	'A lift table raised to the height of a roller conveyor, with its lowered position shown below',
+	ground()
+		. rect( 40, 212, 250, 20, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. $t['svg']
+		. crate( 100, $t['top'], 130, 70 )
+		. $rollers
+		. rect( 306, $t['top'] + 12, 152, 10 )
+		. rect( 318, $t['top'] + 22, 8, GROUND - $t['top'] - 22 )
+		. rect( 438, $t['top'] + 22, 8, GROUND - $t['top'] - 22 ),
+);
+
+// Lift tables for pallets: a loaded pallet raised on a low profile table, its
+// floor-level starting position ghosted, and the pallet jack that set it down.
+$t = scissor_table( array( 'h' => 92, 'pin' => 200, 'base_top' => 266, 'base_h' => 10, 'base_x' => array( 186, 440 ), 'plat_x' => array( 176, 450 ), 'plat_t' => 12, 'leg' => 220, 'outer' => 14, 'inner' => 9 ) );
+$images['lift-tables-for-pallets'] = array(
+	'A loaded pallet raised on a low profile lift table, its floor-level starting position shown below, and the pallet jack that set it down',
+	ground()
+		. rect( 176, 254, 274, 12, 'none', LINE, 2.5, ' stroke-dasharray="6 5"' )
+		. $t['svg']
+		. pallet( 200, $t['top'], 226 )
+		. crate( 212, $t['top'] - 26, 202, 84 )
+		. pallet_jack( 40 ),
+);
+
 /* ------------------------------------------------------------------ */
 /* News and reports: same hand, same folder                            */
 /* ------------------------------------------------------------------ */
