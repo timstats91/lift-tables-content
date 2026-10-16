@@ -1,7 +1,9 @@
 {
   "defaults": {
     "status": "publish",
-    "categories": ["Lift Tables"]
+    "categories": [
+      "Lift Tables"
+    ]
   },
   "brands": [
     {
@@ -72,7 +74,8 @@
         "https://autoquip.com/products/american-lifts/",
         "https://autoquip.com/autoquip-acquires-american-lifts/",
         "https://www.reliableplant.com/Read/21254/columbus-mckinnon-sells-american-lifts-business-to-autoquip"
-      ]
+      ],
+      "heading": "Lift Tables by American Lifts"
     },
     {
       "slug": "bishamon",
@@ -85,7 +88,8 @@
       "sources": [
         "https://bishamon.com/about-us-pg-en/",
         "https://bishamon.co.jp/en/"
-      ]
+      ],
+      "heading": "Bishamon Lift Tables and Pallet Positioners"
     },
     {
       "slug": "advance-lifts",
@@ -124,7 +128,8 @@
       "sources": [
         "https://www.liftproducts.com/",
         "https://www.liftproducts.com/resource/about-us.html"
-      ]
+      ],
+      "heading": "Lift Tables by Lift Products"
     },
     {
       "slug": "air-technical-industries",
@@ -137,7 +142,8 @@
       "sources": [
         "https://airtechnical.com/",
         "https://www.materialhandling247.com/company/air_technical_industries"
-      ]
+      ],
+      "heading": "Air Technical Industries Lift Tables"
     },
     {
       "slug": "beacon-industries",
@@ -227,7 +233,8 @@
       "sources": [
         "https://econolift.net/",
         "https://econolift.net/lifts-tilts/double-scissor-lift-tables/"
-      ]
+      ],
+      "heading": "Lift Tables by Econo Lift"
     },
     {
       "slug": "superlift",
@@ -254,7 +261,8 @@
         "https://www.langelift.com/manual-hydraulic-lift-tables-main/",
         "https://www.langelift.com/battery-powered-hydraulic-lift-tables/",
         "https://www.langelift.com/modified-custom-lifts/"
-      ]
+      ],
+      "heading": "Lift Tables by Lange Lift"
     },
     {
       "slug": "jet",
