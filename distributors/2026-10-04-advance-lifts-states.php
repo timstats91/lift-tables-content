@@ -28,6 +28,7 @@
  *     Antonio (no trace; the Auburn, WA company is listed).
  *   - Premier Handling Solutions: a manufacturer in the directory.
  *   - Hankin, Mesa and Schaefer: removed by Tim on 28 Sep 2026.
+ *   - Crown Equipment Corporation: a manufacturer; removed 17 Oct 2026.
  *   - D.P. Brown (now Motion Industries), Bastian Material Handling (Bastian),
  *     Arbon-Milwaukee (Arbon), Wisconsin Lift Truck (Wolter), Wiese Planning &
  *     Engineering (Wiese USA), The Tool House and Rhino/Tool House (Rhino Tool
@@ -193,7 +194,6 @@ $rows = array(
 	array( 'Acme Tools', 'Grand Forks', 'ND', '', 'ND', 'listed by Advance as ACME Electric' ),
 	array( 'Stan Houston Equipment Co.', 'Sioux Falls', 'SD', '', 'SD', '' ),
 	array( 'Lift Pro Equipment Co.', 'Sioux Falls', 'SD', '', 'SD', '' ),
-	array( 'Crown Equipment Corporation', 'New Bremen', 'OH', '', 'KS MA MO OH', 'HQ; sheets list Crown Lift Trucks branches in KS, MA, MO and OH' ),
 	array( 'Hy-Tek Material Handling', 'Columbus', 'OH', '', 'KY OH', 'HQ; sheets list Middleburg Heights OH and Florence KY' ),
 	array( 'McCormick Equipment', 'Loveland', 'OH', '', 'KY OH', 'also Perrysburg, Plain City and Dayton, OH; Louisville, Bowling Green and Georgetown, KY' ),
 	array( 'Valley Industrial Trucks', 'Akron', 'OH', '', 'OH', 'also Youngstown, OH' ),
