@@ -1,0 +1,127 @@
+{
+	"_about": "Merchant product URLs found in search-engine results (tools/listings.js). No prices: see docs/SOURCE-TERMS.md.",
+	"listings": {
+		"AX10-4848": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/presto-pneumatic-scissor-li-table-48-x-48-1000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"AX20-4848": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/presto-pneumatic-scissor-li-table-48-x-48-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"AX40-4848": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/presto-pneumatic-scissor-li-table-48-x-48-4000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"AXR20-4848": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/presto-pneumatic-scissor-li-with-rotating-turntable-48-x-48-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"AXT20-3648": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/pneumatic-lift-tilt-table-36-x-48-2000-lb-capacity-986600",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"AXT20-4848": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/pneumatic-lift-tilt-table-48-x-48-2000-lb-capacity-986601",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"XBP24-10": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/prestoli-s-8482-portable-electric-scissor-li-xbp24-10-1000-lb-cap-24x36",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"XBP36-10": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/prestoli-s-8482-portable-electric-scissor-li-xbp36-10-1000-lb-cap-24x48",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"XBP36-15": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/prestolifts-portable-electric-scissor-lift-1500-lb-cap-24x48-xbp36-15/i/G108661162/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/prestoli-s-8482-portable-electric-scissor-li-xbp36-15-1500-lb-cap-24x48",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"XP24-10": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/prestoli-s-8482-portable-manual-scissor-li-xp24-10-1000-lb-cap-24x36",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"XP24-600": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-600-lb-cap-20w-32l-xp24-600/i/G2755422/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"XP36-10": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/prestoli-s-8482-portable-manual-scissor-li-xp36-10-1000-lb-cap-24x48",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/prestolifts-portable-manual-scissor-lift-1000-lb-cap-24x48-xp36-10/i/G908661164/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"XP36-15": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/prestolifts-portable-manual-scissor-lift-1500-lb-cap-24x48-xp36-15/i/G708661159/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/prestoli-s-8482-portable-manual-scissor-li-xp36-15-1500-lb-cap-24x48",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		]
+	}
+}

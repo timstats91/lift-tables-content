@@ -1,0 +1,359 @@
+{
+	"_about": "Merchant product URLs found in search-engine results (tools/listings.js). No prices: see docs/SOURCE-TERMS.md.",
+	"listings": {
+		"BX-15": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-industries-bishamon-mobilift-scissor-lift-table-330-lb-capacity-bx-15/i/G508827588/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-scissor-lift-table-330lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-15WB": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-battery-powered-double-scissor-lift-table-330lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-25": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-mobile-scissor-lift-table-foot-control-660-lb-cap-bx-25/i/G7867212/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-scissor-lift-table-660lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-30B": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-mobile-scissor-lift-table-660-lb-cap-24vdc-bx-30b/i/G2295170/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-battery-powered-scissor-lift-table-660lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-30S": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-double-scissor-lift-table-660lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-30SB": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissorlifttable-50in-2038in-stl-660lb-bx-30sb/i/G3325966/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-battery-powered-double-scissor-lift-table-660lb-cap",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-50B": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-1100-lb-cap-24vdc-20-12w-39-5164l-bx-50b/i/G2302058/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-battery-powered-scissor-lift-table-1100lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-50WB": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-industries-bishamon-mobilift-battery-powered-double-scissor-lift-table-1100-lb-cap-bx-50wb/i/G008827590/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-battery-powered-double-scissor-lift-table-1100lb-cap",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-75": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-scissor-lift-table-1760-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"BX-80B": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-1760-lb-cap-24vdc-20-12w-39-5164l-bx-80b/i/G2289780/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/bishamon-mobilift-battery-powered-scissor-lift-table-1760lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"L22K-3153": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-lift-table-2200lb-31x53-115v-hand-ctrl-l22k-3153-115-h/i/G822580947/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-3153-115-H",
+				"variant": "115V, hand control"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/alpha-l22k-single-scissor-lift-table-hand-operated-2200-lb-cap-53-x-31-1ph-115v",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-3153-H",
+				"variant": "115V, hand control"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/bishamon-alpha-lift-table-2-200-lb-capacity-31in-x-53in-top-115v-motor-hand-control-model-l22k-3153-115-h-7009155",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-3153-115-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"L22K-4053": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-lift-table-2200lb-40x53-115v-hand-ctrl-l22k-4053-115-h/i/G522579432/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-4053-115-H",
+				"variant": "115V, hand control"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/alpha-l22k-single-scissor-lift-table-hand-operated-2200-lb-cap-53-x-40-1ph-115v",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-4053-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"L22K-TT4444": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/alpha-l22k-single-scissor-lift-table-hand-operated-2200-lb-cap-44-x-44-1ph-115v",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-TT4444-115-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"L22K-TT4448": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/alpha-l22k-single-scissor-lift-table-hand-operated-2200-lb-cap-48-x-44-1ph-115v",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-TT4448-115-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"L22K-TT4848": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/alpha-l22k-single-scissor-lift-table-hand-operated-2200-lb-cap-48-x-48-1ph-115v",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L22K-TT4848-115-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"L44K-4052": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-lift-table-4400lb-40x52-115v-hand-ctrl-l44k-4052-115-h/i/G222582251/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L44K-4052-115-H",
+				"variant": "115V, hand control"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/bishamon-alpha-lift-table-4400-lb-capacity-40in-x-52in-top-115v-motor-hand-control-model-l44k-4052-115-h-7009235",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L44K-4052-115-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"L66K-4059": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-lift-table-6600lb-40x59-115v-hand-ctrl-l66k-4059-115-h/i/G422579853/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L66K-4059-115-H",
+				"variant": "115V, hand control"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/alpha-l66k-single-scissor-lift-table-hand-operated-6600-lb-cap-59-x-40-1ph-115v",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L66K-4059-115-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"L66K-4078": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/alpha-l66k-single-scissor-lift-table-hand-operated-6600-lb-cap-78-x-40-1ph-115v",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "L66K-4078-115-H",
+				"variant": "115V, hand control"
+			}
+		],
+		"LX-100N": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-2200-lb-cap-115v-24w-51l-lx-100ne-h/i/G9904657/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "LX-100NE-H",
+				"variant": "115V"
+			}
+		],
+		"LX-100W": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-3-phase-2200-lb-cap-230v-34-12w-51l-lx-100w-230-1-h/i/G2137445/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "LX-100W-230-1-H",
+				"variant": "230V 1-phase"
+			}
+		],
+		"LX-200N": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-hydraulic-lift-table-4400-lb-cap-33-12w-55-12l-lx-200ne-h/i/G9835962/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "LX-200NE-H",
+				"variant": "115V"
+			}
+		],
+		"LX-200WM": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-4400-lb-cap-230v-45-12w-61-12l-lx-200wme-h/i/G2137436/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "LX-200WME-H",
+				"variant": "115V"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/bishamon-low-profile-lift-table-4400-lb-capacity-39-4in-lift-model-lx-200wme-h-109239",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search",
+				"part": "LX-200WME-H",
+				"variant": "115V"
+			}
+		],
+		"LX-25L": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-550-lb-cap-115v-23-12w-40l-lx-25l/i/G2137427/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"LX-50L": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-1100-lb-cap-115v-23-12w-40l-lx-50l/i/G2137418/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"X-20C": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-440-lb-cap-19-12w-25-12l-x-20c/i/G8137184/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"X-25E": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-550-lb-cap-110v-19-12w-32l-x-25e/i/G2113925/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"X-30SE": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-660-lb-cap-110v-20w-40l-x-30se/i/G2116180/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"X-50C": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-1100-lb-cap-20w-40-l-x-50c/i/G2293667/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"X-50E": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-1100-lb-cap-115v-20w-40l-x-50e/i/G2112595/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"X-75C": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/bishamon-scissor-lift-table-foot-control-1650-lb-cap-20w-40l-x-75c/i/G9845543/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		]
+	}
+}

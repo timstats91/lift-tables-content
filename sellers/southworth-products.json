@@ -1,0 +1,133 @@
+{
+	"_about": "Merchant product URLs found in search-engine results (tools/listings.js). No prices: see docs/SOURCE-TERMS.md.",
+	"listings": {
+		"A-350W": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-770-lb-cap-23-1932w-35-1316l-a-350w/i/G0806635/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"A-500": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-cart-1100-lb-cap-23-58w-35-1316l-a-500/i/G0383101/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"A-800": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-1760-lb-cap-23-1932w-39-1332l-a-800/i/G0960391/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"L-150": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-330-lb-cap-17-34w-28l-l-150/i/G3100255/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"L-250": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-550-lb-cap-19-34w-31-12l-l-250/i/G2914606/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"LL1.1-26": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-1100-lb-cap-115v-20w-36l-ll11-26-2036/i/G1820141/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"LL1.5-35": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-1500-lb-cap-115v-24w-48l-ll15-35-2448/i/G0688810/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"LS05-30W": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-500-lb-cap-115v-16w-24l-ls05-30w-1624/i/G9867234/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"LS2-36": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-2000-lb-cap-24w-48l-ls2-36/i/G2183189/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"LS4-36": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-4000-lb-cap-115v-24w-48l-ls4-36-24-x-48/i/G9945196/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"PLM-100": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-220-lb-cap-20w-31-12l-plm-100/i/G9903555/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"PLM-100W": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-220-lb-cap-24w-36l-plm-100w/i/G9903546/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"PLM-150": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-330-lb-cap-20w-31-12l-plm-150/i/G9903537/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"PLM-150W": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-330-lb-cap-24w-36l-plm-150w/i/G9903521/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"PLM-250": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-500-lb-cap-20w-31-12l-plm-250/i/G9903512/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"ZLS2-35": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/southworth-scissor-lift-table-2000-lb-cap-115v-50w-48l-zls2-35-50-x-48/i/G9945223/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		]
+	}
+}

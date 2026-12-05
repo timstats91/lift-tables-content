@@ -1,0 +1,83 @@
+{
+	"_about": "Sellers we link to. A product is published only if at least one merchant here lists it. link_template builds the outbound URL from {url}, {url_encoded} and {subid}: the plain product URL now, the network deep link once approved. show_prices stays false until the merchant's own site terms are checked and allow showing its prices. rel is 'nofollow' before approval and 'sponsored nofollow' after.",
+	"merchants": {
+		"zoro": {
+			"name": "Zoro",
+			"site": "https://www.zoro.com",
+			"program": {
+				"network": "FlexOffers (3.2%, 30-day cookie, page dated 31 Jul 2026); CJ also reported",
+				"status": "not-applied"
+			},
+			"terms": {
+				"checked": "2026-11-17",
+				"url": "https://www.zoro.com/legal/",
+				"note": "No scraping/data extraction; no Zoro Content on other sites for unpermitted commercial purpose. Links OK. Prices only via affiliate program."
+			},
+			"show_prices": false,
+			"rel": "nofollow",
+			"link_template": "{url}"
+		},
+		"global-industrial": {
+			"name": "Global Industrial",
+			"site": "https://www.globalindustrial.com",
+			"program": {
+				"network": "Unconfirmed (affiliate page blocks automated access; third parties say 4%)",
+				"status": "not-applied"
+			},
+			"terms": {
+				"checked": null,
+				"note": "Terms page blocks scripts and the browser pane (403). Tim to read by hand."
+			},
+			"show_prices": false,
+			"rel": "nofollow",
+			"link_template": "{url}"
+		},
+		"northern-tool": {
+			"name": "Northern Tool",
+			"site": "https://www.northerntool.com",
+			"program": {
+				"network": "CJ (3%) / FlexOffers (2.4%)",
+				"status": "not-applied"
+			},
+			"terms": {
+				"checked": "2026-11-17",
+				"url": "https://www.northerntool.com/terms-and-conditions",
+				"note": "Personal, non-commercial use only; no copying or displaying site information. Text links only (logo links need written approval)."
+			},
+			"show_prices": false,
+			"rel": "nofollow",
+			"link_template": "{url}"
+		},
+		"msc": {
+			"name": "MSC Industrial Supply",
+			"site": "https://www.mscdirect.com",
+			"program": {
+				"network": "FlexOffers (reported)",
+				"status": "not-applied"
+			},
+			"terms": {
+				"checked": null,
+				"note": "Site refuses automated visitors. Tim to read by hand."
+			},
+			"show_prices": false,
+			"rel": "nofollow",
+			"link_template": "{url}"
+		},
+		"webstaurantstore": {
+			"name": "WebstaurantStore",
+			"site": "https://www.webstaurantstore.com",
+			"program": {
+				"network": "Unconfirmed (Cuelinks CPC campaign only)",
+				"status": "not-applied"
+			},
+			"terms": {
+				"checked": "2026-11-17",
+				"url": "https://www.webstaurantstore.com/policies.html#Terms_of_Use",
+				"note": "No robots and no manual process to monitor or copy material. Fair links allowed."
+			},
+			"show_prices": false,
+			"rel": "nofollow",
+			"link_template": "{url}"
+		}
+	}
+}

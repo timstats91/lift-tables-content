@@ -1,0 +1,69 @@
+{
+	"_about": "Merchant product URLs found in search-engine results (tools/listings.js). No prices: see docs/SOURCE-TERMS.md.",
+	"listings": {
+		"DSLT-770": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/jet-dslt-770-double-scissors-51-18in-max-140778/i/G1939572/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/jet-hydraulic-double-scissor-lift-table-770-lb-capacity-model-dslt-770-16905",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"SLT-1100": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/jet-jumbo-scissor-lift-table-slt-1100/i/G110765636/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/jet-jumbo-hydraulic-scissor-lift-table-1-100-lb-capacity-model-slt-1100-37308",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"SLT-1650": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/jet-slt-1650-quick-lift-pump-1-650-lb-cap-140779/i/G1939590/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/jet-scissor-lift-total-capacity-1500-lb-shelves-qty-1-material-steel-model-140779-5717318",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"SLT-330F": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/jet-slt-330f-folding-handle-330-lb-capaci-140771/i/G0922166/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/jet-scissor-lift-table-text-total-capacity-1500-lb-shelves-qty-1-material-steel-model-140771-5717300",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"SLT-660F": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/jet-scissor-lift-table-slt-660f/i/G910765621/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		]
+	}
+}

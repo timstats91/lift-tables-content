@@ -1,0 +1,507 @@
+{
+	"_about": "Merchant product URLs found in search-engine results (tools/listings.js). No prices: see docs/SOURCE-TERMS.md.",
+	"listings": {
+		"EHLT-2448-2-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-2k-24x48-ehlt-2448-2-43/i/G5425668/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-2448-3-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-3k-24x48-ehlt-2448-3-43/i/G5425659/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-2448-3-43-QS": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-24-x-48-electric-hydraulic-lift-table-load-cap-3000-lb-ehlt-2448-3-43-qs/i/G1745550/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-capacity-3000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-2448-3-43-qs-4475812",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-2448-4-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-51l-x-24-38w-4000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-4k-24x48-ehlt-2448-4-43/i/G5425640/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3060-2-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-2k-30x60-ehlt-3060-2-43/i/G7459019/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			}
+		],
+		"EHLT-3060-3-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-30-x-60-electric-hydraulic-lift-table-load-cap-3000-lb-ehlt-3060-3-43/i/G1745541/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3060-3-43-QS": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-capacity-3000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-3060-3-43-qs-4476014",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-30-x-60-electric-hydraulic-lift-table-load-cap-3000-lb-ehlt-3060-3-43-qs/i/G1745499/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3060-4-43-QS": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-capacity-4000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-3060-4-43-qs-4476170",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-30-x-60-electric-hydraulic-lift-table-load-cap-4000-lb-ehlt-3060-4-43-qs/i/G1745578/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3072-2-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-2k-30x72-ehlt-3072-2-43/i/G7459195/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3072-3-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-3k-30x72-ehlt-3072-3-43/i/G7459247/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-30x72-electric-hydraulic-lift-capacity-3000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-3072-3-43-5007421",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3072-4-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-4k-30x72-ehlt-3072-4-43/i/G7459271/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-30x72-electric-hydraulic-lift-capacity-4000-lb-model-ehlt-3072-4-43-5007439",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3648-5-44": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-54l-x-36-38w-5000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3648-6-44": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-6k-36x48-ehlt-3648-6-44/i/G7459238/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			}
+		],
+		"EHLT-3672-2-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-72l-x-36-38w-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3672-3-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-72-38l-x-36-38w-3000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-36x72-electric-hydraulic-lift-capacity-3000-lb-model-ehlt-3672-3-43-5007412",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-3k-36x72-ehlt-3672-3-43/i/G7459518/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3672-4-43": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-36x72-electric-hydraulic-lift-capacity-4000-lb-model-ehlt-3672-4-43-5007447",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-4k-36x72-ehlt-3672-4-43/i/G7459369/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3672-5-44": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-72-38l-x-36-38w-5000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-3684-4-56": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-84l-x-36-38w-4000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4048-3-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-51l-x-40-38w-3000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-3k-40x48-ehlt-4048-3-43/i/G5425625/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4048-3-43-QS": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-40-x-48-electric-hydraulic-lift-table-load-cap-3000-lb-ehlt-4048-3-43-qs/i/G1745480/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-capacity-3000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-4048-3-43-qs-4476022",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4048-4-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-4k-40x48-ehlt-4048-4-43/i/G5425616/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4048-4-43-QS": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-capacity-4000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-4048-4-43-qs-4475919",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-40-x-48-electric-hydraulic-lift-table-load-cap-4000-lb-ehlt-4048-4-43-qs/i/G1745672/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4848-1-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-51l-x-48-38w-1000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4848-3-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/vestil-electric-hydraulic-scissor-li-table-ehlt-4848-3-43-48-x-48-3000-lb",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			}
+		],
+		"EHLT-4848-3-43-QS": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-3k-48x48-ehlt-4848-3-43-qs/i/G1745648/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-capacity-3000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-4848-3-43-qs-4476081",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4848-4-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/vestil-electric-hydraulic-scissor-li-table-ehlt-4848-4-43-48-x-48-4000-lb",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-table-4k-48x48-ehlt-4848-4-43/i/G5425607/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4848-4-43-QS": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-48x48-electric-hydraulic-lift-table-capacity-4000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-4848-4-43-qs-4475791",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-4-000-lb-48-x-48-in-ehlt-4848-4-43-qs/i/G1745657/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4848-5-44": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-54l-x-48-38w-5000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4860-2-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-60-38l-x-48-38w-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4872-2-43": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-72-38l-x-48-38w-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4872-3-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-48-x-72-electric-hydraulic-lift-table-load-cap-3000-lb-ehlt-4872-3-43/i/G1745611/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4872-3-43-QS": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-3000-lb-capacity-72-3-8in-l-x-48-3-8in-w-platform-2-hp-model-ehlt-4872-3-43-qs-80376",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-48-x-72-electric-hydraulic-lift-table-load-cap-3000-lb-overall-height-43-ehlt-4872-3-43-qs/i/G1745587/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4872-4-43": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-scissor-lift-table-4000-lb-cap-460v-48-38w-72l-ehlt-4872-4-43/i/G9903564",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/vestil-electric-hydraulic-scissor-li-table-ehlt-4872-4-43-72-x-48-4000-lb",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "webstaurantstore",
+				"url": "https://www.webstaurantstore.com/vestil-ehlt-4872-4-43-powered-hydraulic-scissor-lift-table-with-48-x-72-platform-and-43-lift-and-4-000-lb-capacity/736EHLT48724.html",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			}
+		],
+		"EHLT-4872-4-43-QS": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-electric-hydraulic-scissor-lift-table-capacity-4000-lb-lowered-height-7-in-raised-height-43-in-model-ehlt-4872-4-43-qs-4476057",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-4-000-lb-48-x-72-in-ehlt-4872-4-43-qs/i/G1745663/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4872-5-44": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-72-38l-x-48-38w-5000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-4896-2-55": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-electric-hydraulic-lift-table-2k-48x96-ehlt-4896-2-55/i/G7456797/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			},
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-electric-hydraulic-lift-table-96-38l-x-48-38w-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLT-E-2448-2-41": [
+			{
+				"merchant": "northern-tool",
+				"url": "https://www.northerntool.com/products/vestil-economical-electric-hydraulic-lift-table-2k-model-ehlt-e-2448-2-41-5593491",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			},
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-steel-economical-electric-hydraulic-lift-table-24-in-x-48-in-2000-lb-capacity-blue-ehlt-e-2448-2-41/i/G312507508/",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLTG-3850-2-36": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-ground-lift-scissor-table-56-14l-x-60-1316w-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLTG-5250-2-36": [
+			{
+				"merchant": "zoro",
+				"url": "https://www.zoro.com/vestil-ground-lift-scissor-table-2k-52-x-515-ehltg-5250-2-36/i/G7459201/",
+				"checked": "2026-11-18",
+				"found_via": "search"
+			}
+		],
+		"EHLTP-3648-3-48-D2": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/portable-electric-hydraulic-lift-table-12v-dc-36x48-3000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLTP-4848-1-48-D2": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/portable-electric-hydraulic-lift-table-12v-dc-48x48-1000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLTT-3648-1-47": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/li-tilt-scissor-table-1",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLTT-4848-3-47": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/li-tilt-scissor-table-7",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLTT-4848-4-47": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/li-tilt-scissor-table-8",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"EHLTX-4853-2-39": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/steel-low-profile-electric-hydraulic-scissor-lift-table-53l-x-48w-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"PST-2448-1-46": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/stainless-steel-12v-dc-long-deck-cart-48-38-x-24-38-platform-1000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		],
+		"PST-2464-2-58": [
+			{
+				"merchant": "global-industrial",
+				"url": "https://www.globalindustrial.com/p/stainless-steel-hydraulic-cart-64-38-x-24-38-platform-2000-lb-capacity",
+				"checked": "2026-11-18",
+				"found_via": "merchant-search"
+			}
+		]
+	}
+}
